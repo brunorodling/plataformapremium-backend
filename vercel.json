@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "server.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "server.js"
+    }
+  ],
+  "env": {
+    "ASAAS_API_KEY": "$aact_prod_000MzkwODA2MWY2OGM3MWRlMDU2NWM3MzJlNzZmNGZhZGY6OjUwNjMwNzBkLTdmMGMtNDQ0OC04MjhmLWU2NmM5N2U5ZDk3Njo6JGFhY2hfNmZjNDI1Y2YtOTQxMi00NjY0LWE2MzUtMzliOWQ0NTA1NTA4"
+  }
+}
